@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lumen AI – Your smart assistant</title>
-<meta name="description" content="Lumen AI is a friendly AI assistant that helps you answer questions, write and edit text, and code.">
-<meta property="og:title" content="Lumen AI – Your smart assistant">
+<title>Askly – Your smart assistant</title>
+<meta name="description" content="Askly is a friendly AI assistant that helps you answer questions, write and edit text, and code.">
+<meta property="og:title" content="Askly – Your smart assistant">
 <meta property="og:description" content="Ask questions, draft emails and get coding help in plain language.">
 <meta property="og:type" content="website">
 <meta name="robots" content="index, follow">
@@ -52,7 +52,8 @@
   header .wrap { display: flex; justify-content: space-between; align-items: center; }
   .logo { font-weight: 800; font-size: 1.4rem; text-decoration: none; }
   nav { display: flex; gap: 24px; font-size: .95rem; }
-  nav a { text-decoration: none; color: var(--muted); }
+  nav a { text-decoration: none; color: var(--muted); white-space: nowrap; }
+  .logo { white-space: nowrap; }
   nav a:hover { color: var(--ink); }
 
   .btn {
@@ -63,7 +64,7 @@
   .btn:hover { filter: brightness(1.1); }
   .btn.ghost { background: transparent; color: var(--ink); border: 1.5px solid var(--line); }
 
-  .hero { display: grid; grid-template-columns: 1.1fr 1fr; gap: 48px; align-items: center; padding: 56px 0 80px; }
+  .hero { display: grid; grid-template-columns: 1.1fr 1fr; gap: 48px; align-items: center; padding: 56px 24px 80px; }
   .hero h1 { font-size: clamp(2.4rem, 5.5vw, 4rem); font-weight: 800; letter-spacing: -0.02em; }
   .hero p { color: var(--muted); font-size: 1.15rem; margin: 20px 0 28px; max-width: 46ch; }
   .hero .actions { display: flex; gap: 12px; flex-wrap: wrap; }
@@ -115,7 +116,7 @@
   @media (max-width: 800px) {
     .hero { grid-template-columns: 1fr; padding-top: 24px; }
     .features { grid-template-columns: 1fr; }
-    nav { gap: 16px; }
+    nav { gap: 14px; font-size: .85rem; }
   }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style>
@@ -124,7 +125,7 @@
 
 <header>
   <div class="wrap">
-    <a class="logo" href="#">Lumen AI</a>
+    <a class="logo" href="#">Askly</a>
     <nav>
       <a href="#features">Features</a>
       <a href="#how">How it works</a>
@@ -137,7 +138,7 @@
   <div class="wrap hero">
     <div>
       <h1>An assistant that helps you think, write and build.</h1>
-      <p>Ask a question, draft an email, or debug your code. Lumen AI answers in plain language and gets better the more you use it.</p>
+      <p>Ask a question, draft an email, or debug your code. Askly answers in plain language and gets better the more you use it.</p>
       <div class="actions">
         <a class="btn" href="#start">Try it free</a>
         <a class="btn ghost" href="#how">See how it works</a>
@@ -146,7 +147,7 @@
 
     <div class="demo" aria-label="Chat demo">
       <div class="chat" id="chat" aria-live="polite">
-        <div class="msg ai">Hi! I'm Lumen. What would you like help with?</div>
+        <div class="msg ai">Hi! I'm Askly. What would you like help with?</div>
       </div>
       <form id="form">
         <input id="input" type="text" placeholder="Type a message…" aria-label="Your message" autocomplete="off">
@@ -162,7 +163,7 @@
 
   <section id="features">
     <div class="wrap">
-      <h2>What Lumen AI can do for you</h2>
+      <h2>What Askly can do for you</h2>
       <div class="features">
         <article class="feature">
           <h3>Answer questions</h3>
@@ -185,7 +186,7 @@
       <h2>Three steps to your first answer</h2>
       <ol class="steps">
         <li><strong>Ask</strong><span>Type your question or task in everyday words.</span></li>
-        <li><strong>Review</strong><span>Lumen replies in seconds. Ask follow-ups to go deeper.</span></li>
+        <li><strong>Review</strong><span>Askly replies in seconds. Ask follow-ups to go deeper.</span></li>
         <li><strong>Use it</strong><span>Copy the result, or keep chatting to improve it.</span></li>
       </ol>
     </div>
@@ -194,7 +195,7 @@
   <section id="start">
     <div class="wrap">
       <div class="cta">
-        <h2>Start using Lumen AI today</h2>
+        <h2>Start using Askly today</h2>
         <p>No credit card needed. Create an account in under a minute.</p>
         <a class="btn" href="#" onclick="alert('Connect this button to your signup page.'); return false;">Create free account</a>
       </div>
@@ -203,7 +204,7 @@
 </main>
 
 <footer>
-  <div class="wrap">© 2026 Lumen AI. All rights reserved.</div>
+  <div class="wrap">© 2026 Askly. All rights reserved.</div>
 </footer>
 
 <script>
